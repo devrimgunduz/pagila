@@ -1,6 +1,6 @@
 # New sample databases is out: pg_fil
 
-I will not be adding any new features to Pagila. [pg_fil}(https://github.com/devrimgunduz/pg_fil) is a replacement for Pagila.
+I will not be adding any new features to Pagila. [pg_fil](https://github.com/devrimgunduz/pg_fil) is a replacement for Pagila.
 pg_fil includes 6 new and shiny databases.
 
 # Pagila
